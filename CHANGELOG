@@ -1,4 +1,4 @@
-Unreleased
+0.1.3 30 November 2025 Jens Van Deynse <jens.vandeynse@...>
 - Install audit-rules on EL10 (provides augenrules)
 
 0.1.2 10 March 2021 Dennis Wagelaar <dennis.wagelaar@...>

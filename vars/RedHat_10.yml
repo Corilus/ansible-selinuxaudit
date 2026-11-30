@@ -1,6 +1,7 @@
 ---
 auditd_packages:
   - audit
+  - audit-rules
   - audispd-plugins
 auditd_defaults:
   action_mail_acct: root
